@@ -4,6 +4,7 @@ B.E. in Artificial Intelligence and Data Science at Dwarkadas J. Sanghvi College
 
 I build applied AI/ML systems and the frontend interfaces around them, spanning LLM pipelines, real-time voice agents, NLP semantic checks, computer vision, bioinformatics, and React/Next.js web apps.
 
+- Portfolio: [moksh-mathukia.vercel.app](https://moksh-mathukia.vercel.app)
 - Email: [mokshrupeshmathukia@gmail.com](mailto:mokshrupeshmathukia@gmail.com)
 - GitHub: [github.com/moksh-09](https://github.com/moksh-09)
 
