@@ -1,6 +1,6 @@
 # Moksh Mathukia
 
-B.E. in Artificial Intelligence and Data Science at Dwarkadas J. Sanghvi College of Engineering, Mumbai University
+Artificial Intelligence and Data Science at Dwarkadas J. Sanghvi College of Engineering, Mumbai University
 
 I build applied AI/ML systems and the frontend interfaces around them, spanning LLM pipelines, real-time voice agents, NLP semantic checks, computer vision, bioinformatics, and React/Next.js web apps.
 
